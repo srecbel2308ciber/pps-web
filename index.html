@@ -4,37 +4,75 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Portfolio" />
+
+    <!-- Política de Seguridad de Contenido -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="
+        default-src 'self';
+        script-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://kit.fontawesome.com;
+        style-src 'self' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://fonts.googleapis.com 'unsafe-inline';
+        font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com data:;
+        img-src 'self' data:;
+        object-src 'none';
+        connect-src 'self';
+        frame-ancestors 'none';
+        base-uri 'self';
+        form-action 'self';
+      "
+    />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <!--  Se mantiene crossorigin en fonts.gstatic, necesario para Google Fonts -->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <script
-      src="https://kit.fontawesome.com/fa62c117c7.js"
-      crossorigin="anonymous"
-    ></script>
+
+    <!--  Eliminado crossorigin="anonymous" inseguro -->
+    <script src="https://kit.fontawesome.com/fa62c117c7.js"></script>
+
     <link rel="stylesheet" href="styles.css" />
     <title>Raj Shekhar</title>
   </head>
+
   <body class="light" id="top">
+
+    <input type="radio" name="lang" class="lang-es" id="lang-es" checked>
+    <input type="radio" name="lang" class="lang-en" id="lang-en">
+
     <header class="header center">
       <h3>
-        <a href="https://rjshkhr.github.io/cleanfolio-minimal" class="link"
-          >RS.</a
+        <a href="https://raulortegar.github.io/pps-web" class="link"
+          >PPS Web</a
         >
       </h3>
 
       <nav class="nav center">
         <ul class="nav__list center">
           <li class="nav__list-item">
-            <a class="link link--nav" href="#projects">Projects</a>
+            <a class="link link--nav es" href="#contenidos">Contenidos</a>
+            <a class="link link--nav en" href="#contenidos">Content</a>
           </li>
           <li class="nav__list-item">
-            <a class="link link--nav" href="#skills">Skills</a>
+            <a class="link link--nav es" href="#tools">Herramientas</a>
+            <a class="link link--nav en" href="#tools">Tools</a>
           </li>
           <li class="nav__list-item">
-            <a class="link link--nav" href="#contact">Contact</a>
+            <a class="link link--nav" href="#team">Equipo</a>
+          </li>
+	  <li class="nav__list-item">
+	    <a class="link link--nav es" href="#team">Equipo</a>
+	    <a class="link link--nav en" href="#team">Team</a>
+	  </li>
+          <li class="nav__list-item">
+            <a class="link link--nav es" href="#contact">Contacto</a>
+            <a class="link link--nav en" href="#contact">Contact</a>
+          </li>
+          <li class="nav__list-item">
+            <label for="lang-es" class="link link--nav">Es</label>
+            <label for="lang-en" class="link link--nav">En</label>
           </li>
         </ul>
 
@@ -55,19 +93,30 @@
     <main>
       <!-- About -->
       <div class="about center">
-        <h1>Hi, I am <span class="about__name">Raj Shekhar.</span></h1>
-        <h2 class="about__role">A Front end Developer.</h2>
+        <h1><span class="about__name es">Puesta en Producción Segura</span></h1>
+        <h1><span class="about__name en">Safe Production Deployment</span></h1>
+        <h2 class="about__role es">Módulo del CE en Ciberseguridad en IT, curso 25-26</h2>
+        <h2 class="about__role en">CE Module on Cybersecurity in IT, course 25-26</h2>
+        <p class="about__desc es">
+          Web básica como práctica de uso de git y
+          gitflow, dentro de las buenas prácticas para el despliegue de software.
+          Curso impartido por el IES Aguadulce en 2025/26
+        <h1><span class="about__name">Puesta en Producción Segura</span></h1>
+        <h2 class="about__role">Módulo del <abbr title="Curso Especialista">CE</abbr> en Ciberseguridad en <abbr title="Tecnologías de la Información">IT</abbr><br> Curso 2025/26</h2>
         <p class="about__desc">
-          Consectetur neque sed quam molestiae consectetur nesciunt sit alias
-          Vitae libero perferendis reprehenderit optio veritatis Accusantium at
-          voluptatum cumque temporibus et Explicabo iste porro quis numquam
-          distinctio Repellendus adipisci nam perferendis amet eaque hic
-          Voluptates
+          Web básica como práctica de uso de git y gitflow, dentro de las buenas
+          prácticas para el despliegue de software. Curso impartido por el IES
+          Aguadulce en 2025/26.
+        </p>
+        <p class="about__desc en">
+        Basic website as a practical exercise in using Git and 
+        Gitflow, within the framework of best practices for software deployment.
+        Course taught by IES Aguadulce in 2025/26
         </p>
 
         <div class="about__contact center">
-          <a href="https://example.com">
-            <span class="btn btn--outline">Resume</span>
+          <a href="https://iesaguadulce.com">
+            <span class="btn btn--outline">IES AGUADULCE</span>
           </a>
 
           <a
@@ -89,32 +138,42 @@
       </div>
 
       <!-- Projects -->
-      <section id="projects" class="section projects">
-        <h2 class="section__title">Projects</h2>
+      <section id="contenidos" class="section projects">
+        <h2 class="section__title es">Contenidos</h2>
+        <h2 class="section__title en">Contents</h2>
 
         <div class="projects__grid">
           <div class="project">
-            <h3>Project 1</h3>
-            <p class="project__description">
-              Ipsum accusamus ea excepturi aliquid eligendi amet. Explicabo
-              sapiente debitis labore sed ipsam Mollitia repellat illum quod
-              unde beatae Quis
+            <h3 class="es">Pruebas Unitarias</h3>
+            <h3 class="en">Unit Tests</h3>
+            <p class="project__description es">
+              Para verificar, de forma aislada, que cada
+              componente o función del código funciona correctamente antes de integrarse con el resto del
+              sistema. Permiten detectar errores de manera temprana, reducir costes de corrección y facilitar
+              el mantenimiento evolutivo del software. Su impacto en una PPS es directo: al minimizar fallos
+              ocultos, aumentar la fiabilidad del código y asegurar que los cambios no rompen
+              funcionalidades existentes, se reduce el riesgo de errores críticos en producción y se
+              incrementa la estabilidad y confianza en el despliegue final.
+            </p>
+            <p class="project__description en">
+              To verify, in isolation, that each
+              component or function of the code works correctly before integrating it with the rest of the
+              system. They allow for early error detection, reduce correction costs, and facilitate
+              the evolutionary maintenance of the software. Their impact on a PPS is direct: by minimizing hidden
+              failures, increasing code reliability, and ensuring that changes do not break
+              existing functionalities, the risk of critical errors in production is reduced, and
+              stability and confidence in the final deployment are increased.
             </p>
             <ul class="project__stack">
-              <li class="project__stack-item">SASS</li>
-              <li class="project__stack-item">TypeScript</li>
-              <li class="project__stack-item">React</li>
+              <li class="project__stack-item">JUnit 5</li>
+              <li class="project__stack-item">TestNG</li>
+              <li class="project__stack-item">Mockito</li>
+              <li class="project__stack-item">Mocha+Chai</li>
+              <li class="project__stack-item">Jasmine</li>
             </ul>
 
             <a
-              href="https://github.com"
-              aria-label="source code"
-              class="link link--icon"
-            >
-              <i aria-hidden="true" class="fab fa-github"></i>
-            </a>
-            <a
-              href="https://example.com"
+              href="https://www.geeksforgeeks.org/software-testing/unit-testing-software-testing/"
               aria-label="live preview"
               class="link link--icon"
             >
@@ -123,27 +182,47 @@
           </div>
 
           <div class="project">
-            <h3>Project 2</h3>
-            <p class="project__description">
-              Ipsum accusamus ea excepturi aliquid eligendi amet. Explicabo
-              sapiente debitis labore sed ipsam Mollitia repellat illum quod
-              unde beatae Quis
+            <h3>OWASP-ASVS</h3>
+            <p class="project__description es">
+              El estandar ASVS (Application Security Verification Standard) proporciona un
+marco de requisitos y controles de seguridad para verificar que una aplicación cumple con
+buenas prácticas de desarrollo seguro antes de su puesta en producción. Su objetivo es
+asegurar que el software ha sido evaluado de forma sistemática en aspectos clave como
+autenticación, gestión de sesiones, control de acceso, cifrado, validación de datos o protección
+frente a vulnerabilidades comunes. Aplicarlo en el ciclo de desarrollo permite reducir riesgos,
+garantizar un nivel de seguridad consistente y ofrecer una base sólida para una puesta en
+producción segura y confiable.
+            </p>
+            <p class="project__description en">
+The ASVS (Application Security Verification Standard) provides a
+framework of security requirements and controls to verify that an application complies with
+secure development best practices before deployment. Its objective is
+to ensure that the software has been systematically evaluated on key aspects such as
+authentication, session management, access control, encryption, data validation, and protection
+against common vulnerabilities. Applying it throughout the development lifecycle reduces risks,
+guarantees a consistent level of security, and provides a solid foundation for a secure and reliable
+production deployment.
             </p>
             <ul class="project__stack">
-              <li class="project__stack-item">SASS</li>
-              <li class="project__stack-item">TypeScript</li>
-              <li class="project__stack-item">React</li>
+              <li class="project__stack-item es">NIveles ASVS</li>
+              <li class="project__stack-item en">ASVS levels</li>
+              <li class="project__stack-item es">Autenticación</li>
+              <li class="project__stack-item en">Authentication</li>
+              <li class="project__stack-item es">Gestión de sesiones</li>
+              <li class="project__stack-item en">Session management</li>
+              <li class="project__stack-item es">Control de acceso</li>
+              <li class="project__stack-item en">Access control</li>
+              <li class="project__stack-item es">Validar entrada</li>
+              <li class="project__stack-item en">Validate input</li>
+              <li class="project__stack-item es">Cifrado/Criptografía</li>
+              <li class="project__stack-item en">Encryption/Cryptography</li>
+              <li class="project__stack-item es">Seguridad Api</li>
+              <li class="project__stack-item en">Api Security</li>
             </ul>
 
+            
             <a
-              href="https://github.com"
-              aria-label="source code"
-              class="link link--icon"
-            >
-              <i aria-hidden="true" class="fab fa-github"></i>
-            </a>
-            <a
-              href="https://example.com"
+              href="https://owasp.org/www-project-application-security-verification-standard/"
               aria-label="live preview"
               class="link link--icon"
             >
@@ -152,27 +231,36 @@
           </div>
 
           <div class="project">
-            <h3>Project 3</h3>
-            <p class="project__description">
-              Ipsum accusamus ea excepturi aliquid eligendi amet. Explicabo
-              sapiente debitis labore sed ipsam Mollitia repellat illum quod
-              unde beatae Quis
+            <h3>CI/CD</h3>
+            <p class="project__description es">
+             El CI/CD (Integración Continua/Despliegue continuo) es un conjunto de prácticas que
+automatizan la construcción, prueba y despliegue de aplicaciones, permitiendo entregar
+cambios de manera rápida y confiable. Asegura que cada modificación del código pasa por
+pruebas automatizadas (unitarias, de integración y de seguridad) antes de llegar a producción,
+reduciendo errores humanos, garantizando la consistencia del entorno y facilitando la
+detección temprana de vulnerabilidades. Así, se logra un flujo de entrega ágil y seguro, donde
+los riesgos se minimizan y la aplicación se mantiene estable y confiable para los usuarios.
+            </p>
+            <p class="project__description en">
+CI/CD (Continuous Integration/Continuous Deployment) is a set of practices that
+automate the building, testing, and deployment of applications, enabling the rapid and reliable delivery
+of changes. It ensures that every code modification undergoes
+automated testing (unit, integration, and security) before reaching production,
+reducing human error, guaranteeing environment consistency, and facilitating the
+early detection of vulnerabilities. This results in an agile and secure delivery flow,
+minimizing risks and maintaining a stable and reliable application for users.
             </p>
             <ul class="project__stack">
-              <li class="project__stack-item">SASS</li>
-              <li class="project__stack-item">TypeScript</li>
-              <li class="project__stack-item">React</li>
+              <li class="project__stack-item">Docker</li>
+              <li class="project__stack-item">Kubernetes</li>
+              <li class="project__stack-item">Jenkins</li>
+              <li class="project__stack-item">GitHub Actions</li>
+              <li class="project__stack-item">GitLab</li>
+              <li class="project__stack-item">Azure DevOps</li>
             </ul>
 
             <a
-              href="https://github.com"
-              aria-label="source code"
-              class="link link--icon"
-            >
-              <i aria-hidden="true" class="fab fa-github"></i>
-            </a>
-            <a
-              href="https://example.com"
+              href="https://www.getguru.com/es/reference/cicd"
               aria-label="live preview"
               class="link link--icon"
             >
@@ -184,7 +272,8 @@
 
       <!-- Skills -->
       <section class="section skills" id="skills">
-        <h2 class="section__title">Skills</h2>
+        <h2 class="section__title es">Habilidades</h2>
+        <h2 class="section__title en">Skills</h2>
         <ul class="skills__list">
           <li class="skills__list-item btn btn--plain">HTML</li>
           <li class="skills__list-item btn btn--plain">CSS</li>
@@ -200,24 +289,155 @@
           <li class="skills__list-item btn btn--plain">CI/CD</li>
         </ul>
       </section>
+	<!-- Sección Equipo -->
+	<section id="team" class="team-section">
+  		<h2 class="es">Equipo</h2>
+  		<h2 class="en">Team</h2>
+  		<div class="team-container">
+   	 		<div class="team-card">
+      				<h3>Dani</h3>
+    			</div>
+    			<div class="team-card">
+      				<h3>Balbino</h3>
+     			</div>
+    			<div class="team-card">
+      				<h3>Dario</h3>
+      			</div>
+    			<div class="team-card">
+      				<h3>Carlos</h3>
+    			</div>
+    			<div class="team-card">
+      				<h3>Juan Vicente</h3>
+    			</div>
+  			<div class="team-card">
+                                <h3>Alejandro</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Jose Alejandro</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Marian</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Maria Isabel</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Juan Gabriel</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Sergio</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Aimad</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>David</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Samuel</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Luis Alberto</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Nicolas</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Juan Miguel</h3>
+                        </div>
+			<div class="team-card">
+                                <h3>Dalian</h3>
+                        </div>
+	</div>
+	</section>
 
-      <!-- Contact -->
+
+      <!-- Equipo -->
+<section class="section skills" id="equipo">
+  <h2 class="section__title es">Equipo</h2>
+  <h2 class="section__title en">Team</h2>
+  <ul class="skills__list">
+  <li class="skills__list-item btn btn--plain es">Profesor</li>
+  <li class="skills__list-item btn btn--plain en">Teacher</li>
+  <li class="skills__list-item btn btn--plain">Nico Salmerón</li>
+  <li class="skills__list-item btn btn--plain">Juan Vicente</li>
+  <li class="skills__list-item btn btn--plain">Carlos Sanchez</li>
+  <li class="skills__list-item btn btn--plain">Balbino López</li>
+  <li class="skills__list-item btn btn--plain">Daniel Fernández</li>
+  <li class="skills__list-item btn btn--plain">Juan Miguel</li>
+  <li class="skills__list-item btn btn--plain">David Parra</li>
+  <li class="skills__list-item btn btn--plain">María Isabel</li>
+  <li class="skills__list-item btn btn--plain">Dario Fernández</li>
+  <li class="skills__list-item btn btn--plain">Marian Georgian</li>
+  <li class="skills__list-item btn btn--plain">José Alejandro</li>
+  <li class="skills__list-item btn btn--plain">Aimad Moussaid</li>
+  <li class="skills__list-item btn btn--plain">Zelmar Hernán</li>
+  <li class="skills__list-item btn btn--plain">Samuel Reche</li>
+  <li class="skills__list-item btn btn--plain">Dalian Timotei</li>
+
+  </ul>
+</section>
+
+      <!-- Equipo -->
+      <section id="team" class="team-section">
+        <h2>Equipo</h2>
+        <div class="team-container">
+          <div class="team-card"><h3>Dani</h3></div>
+          <div class="team-card"><h3>Balbino</h3></div>
+          <div class="team-card"><h3>Dario</h3></div>
+          <div class="team-card"><h3>Carlos</h3></div>
+          <div class="team-card"><h3>Juan Vicente</h3></div>
+          <div class="team-card"><h3>Alejandro</h3></div>
+          <div class="team-card"><h3>Jose Alejandro</h3></div>
+          <div class="team-card"><h3>Marian</h3></div>
+          <div class="team-card"><h3>Maria Isabel</h3></div>
+          <div class="team-card"><h3>Juan Gabriel</h3></div>
+          <div class="team-card"><h3>Sergio</h3></div>
+          <div class="team-card"><h3>Aimad</h3></div>
+          <div class="team-card"><h3>David</h3></div>
+          <div class="team-card"><h3>Samuel</h3></div>
+          <div class="team-card"><h3>Luis Alberto</h3></div>
+          <div class="team-card"><h3>Nicolas</h3></div>
+          <div class="team-card"><h3>Juan Miguel</h3></div>
+          <div class="team-card"><h3>Dalian</h3></div>
+        </div>
+      </section>
+
+      <!-- Contacto -->
       <section class="section contact center" id="contact">
-        <h2 class="section__title">Contact</h2>
-        <a href="mailto:rjshekhar.official@gmail.com">
-          <span class="btn btn--outline">Email me</span>
+        <h2 class="section__title es">Contacto</h2>
+        <h2 class="section__title en">Contact</h2>
+        <a href="mailto:raul.ortega@iesaguadulce.es">
+          <span class="btn btn--outline es">Contacto</span>
+          <span class="btn btn--outline en">Contact</span>
         </a>
       </section>
     </main>
 
     <footer class="footer">
       <a
-        href="https://github.com/rjshkhr/cleanfolio-minimal"
+        href="https://github.com/raulortegar/pps-web"
         class="link footer__link"
+        target="_blank"
       >
-        Created By Raj Shekhar
+        Creado por Alumnado-PPS
       </a>
+ 		 <a
+   	 href="https://github.com/raulortegar/pps-web"
+   	 class="link footer__link es"
+   	 target="_blank"
+ 	 >
+  	  Creado por Alumnado-PPS
+		  </a>
+      <a
+   	 href="https://github.com/raulortegar/pps-web"
+   	 class="link footer__link en"
+   	 target="_blank"
+ 	 >
+  	  Created by Alumnado-PPS
+		  </a>
     </footer>
+
 
     <div class="scroll-container">
       <div class="scroll-top">
@@ -230,3 +450,4 @@
     <script src="./script.js"></script>
   </body>
 </html>
+
